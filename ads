@@ -3,7 +3,7 @@
   "app_id": "com.m3max.maxnova.simulator",
   "revision": 2,
   "ads_enabled": true,
-  "test_mode": false,
+  "test_mode": true,
   "refresh_seconds": 300,
   "entry_window_seconds": 8,
   "retry_seconds": 60,
