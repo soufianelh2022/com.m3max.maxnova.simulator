@@ -54,17 +54,17 @@
     "reward_minutes": 5,
     "max_per_session": 0
   },
-  "provider": "yandex",
+  "provider": "max",
   "applovin": {
-    "enabled": false,
-    "sdkKey": "",
+    "enabled": true,
+    "sdkKey": "QII74VqNKthnmHirpqqZGK8Jc9P2P_OFnlwWRqIbR8xlmupW0CDRrFC46xOyGXqe8dmt2pHG305BK9KusBV1SR",
     "testDeviceIds": [],
     "adUnits": {
-      "banner": "",
-      "native": "",
-      "interstitial": "",
-      "rewarded": "",
-      "appOpen": ""
+      "banner": "bb6fa88097d077ac",
+      "native": "68428a66450d951c",
+      "interstitial": "c3d0a24244817fdf",
+      "rewarded": "03e677621e18a21f",
+      "appOpen": "c2749856715da51d"
     }
   },
   "popup": {
